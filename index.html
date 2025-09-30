@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Simple File Picker</title>
+</head>
+<body>
+  <h1>Simple File Picker</h1>
+
+  <!-- choose single/multiple files -->
+  <label>
+    Choose files:
+    <input type="file" name="files" multiple>
+  </label>
+
+  <br><br>
+
+  <!-- choose a directory where supported (webkitdirectory is widely used) -->
+  <label>
+    Choose folder (if supported):
+    <input type="file" name="folder" webkitdirectory directory multiple>
+  </label>
+
+  <br><br>
+
+  <!-- form submit does nothing without a backend; kept for usability -->
+  <form method="post" action="#">
+    <input type="submit" value="Submit (no backend)">
+  </form>
+
+  <p style="font-size:0.9em;color:#333">
+    Note: this page intentionally has no JS or CSS. Browsers only expose files you explicitly pick.
+    Without a server or JavaScript you can't read or upload the files — the picker is the UI entry point.
+  </p>
+</body>
+</html>
